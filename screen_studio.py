@@ -49,7 +49,7 @@ APP_VERSION = "1.0.0"
 DEV_SITE = "https://pixelforgestudioprabhath.netlify.app"
 # Update source: a JSON file you host (see update_server/version.json) OR a GitHub
 # "releases/latest" API URL, e.g. https://api.github.com/repos/<user>/<repo>/releases/latest
-UPDATE_URL = DEV_SITE + "/screen-studio/version.json"
+UPDATE_URL = "https://api.github.com/repos/Prabhath528/ScreenStudio/releases/latest"
 
 
 def parse_ver(v):
