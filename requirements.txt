@@ -1,0 +1,13 @@
+PyQt5>=5.15
+mss>=9.0
+opencv-python>=4.8
+numpy>=1.24
+Pillow>=10.0
+pynput>=1.7
+uiautomation>=2.0
+soundcard>=0.4.4
+imageio-ffmpeg>=0.4.9
+# optional (OCR auto-blur): also install Tesseract-OCR for Windows
+# pytesseract>=0.3.10
+# optional (build .exe)
+# pyinstaller>=6.0

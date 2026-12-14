@@ -1,0 +1,5 @@
+{
+  "version": "1.1.0",
+  "download_url": "https://pixelforgestudioprabhath.netlify.app/screen-studio/ScreenStudio.zip",
+  "notes": "Fixes black window while recording/screenshots, adds update checker."
+}
