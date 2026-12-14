@@ -45,7 +45,7 @@ from PyQt5.QtWidgets import (
 np = cv2 = mss = Image = ImageDraw = ImageFilter = ImageOps = mouse = keyboard = None
 AUDIO = None
 
-APP_VERSION = "1.1.0"
+APP_VERSION = "1.0.0"
 DEV_SITE = "https://pixelforgestudioprabhath.netlify.app"
 # Update source: a JSON file you host (see update_server/version.json) OR a GitHub
 # "releases/latest" API URL, e.g. https://api.github.com/repos/<user>/<repo>/releases/latest
